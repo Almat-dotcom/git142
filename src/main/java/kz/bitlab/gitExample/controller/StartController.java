@@ -10,4 +10,9 @@ public class StartController {
     public String first() {
         return "alsjbfsbdm";
     }
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Hello World";
+    }
 }
